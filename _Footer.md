@@ -1,1 +1,1 @@
-BCB420
+BCB420 | Anna | Bioinformatics and Computational Biology
