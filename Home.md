@@ -1,1 +1,7 @@
-Welcome to the Anna_Lai wiki!
+# About
+Welcome to Anna's Wiki Page.
+
+annateresa.lai@mail.utoronto.ca
+
+# Journal Entry
+(pending)
