@@ -4,9 +4,10 @@ Time expected: 2 hours
 Actual time: 2.5 hours
 
 # Steps
-1. Open the Docker image. `docker build -t risserlin/bcb420-base-image:winter2024 .`
-2. Open the url on the computer to open the RStudio Console on the browser, localhost. Create an R notebook.
-3. Add additional libraries to the notebook.
+1. Create a docker file that adds three libraries to the base Docker image. 
+In the command line where the Dockerfile is located, run `docker build -t risserlin/bcb420-base-image:winter2024 .`
+2. Open the url on the computer `http://localhost:8078/` to open the RStudio Console on the browser, localhost. 
+3. Create an R notebook.
 4. Construct matrices in the R notebook.
 5. Push and submit the file to Git Hub. 
 
