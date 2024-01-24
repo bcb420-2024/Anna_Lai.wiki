@@ -1,5 +1,5 @@
 # Account Set Up
-Date January 10, 2024
+Date January 19, 2024
 Time expected: 2 hours
 Actual time: 2.5 hours
 
