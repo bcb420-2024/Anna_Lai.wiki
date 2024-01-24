@@ -4,7 +4,14 @@ Time expected: 2 hours
 Actual time: 2.5 hours
 
 # Steps
-1. Create a docker file that adds three libraries to the base Docker image. 
+1. Create a docker file that adds three libraries to the base Docker image. The resulting image can be found [here](https://hub.docker.com/u/laianna).
+
+`docker login`
+
+`docker tag risserlin/bcb420-base-image:winter2024 laianna/bcb420-base-image`
+
+`docker push laianna/bcb420-base-image`
+
 In the command line where the Dockerfile is located, run `docker build -t risserlin/bcb420-base-image:winter2024 .`
 2. Open the url on the computer `http://localhost:8078/` to open the RStudio Console on the browser, localhost. 
 3. Create an R notebook.
