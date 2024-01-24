@@ -12,7 +12,7 @@ In the command line where the Dockerfile is located, run `docker build -t risser
 5. Push and submit the file to Git Hub. 
 
 # File created
-[Link to Docker file created](Docker)
+[Link to Docker file created](https://github.com/bcb420-2024/Anna_Lai/blob/main/Dockerfile)
 [Link to basic RNotebook ](basic RNotebook )
 
 # Citations (if any)
