@@ -3,12 +3,12 @@ Date February 13, 2024
 Time expected: 10 hours
 Actual time: ? hours
 
-# Data Selection
+## Data Selection
 
-# Data cleaning and HUGO mapping 
+## Data cleaning and HUGO mapping 
 
-# Data Normalization
+## Data Normalization
 
-# Link to Assignment 1
+## Link to Assignment 1
 
-# Citations (if any)
+## Citations (if any)
