@@ -13,7 +13,8 @@ In the command line where the Dockerfile is located, run `docker build -t risser
 
 # File created
 [Link to Docker file created](https://github.com/bcb420-2024/Anna_Lai/blob/main/Dockerfile)
-[Link to basic RNotebook ](basic RNotebook )
+
+[Link to basic RNotebook ](basic RNotebook)
 
 # Citations (if any)
 
