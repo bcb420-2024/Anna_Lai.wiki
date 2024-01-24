@@ -13,6 +13,7 @@ Actual time: 2.5 hours
 `docker push laianna/bcb420-base-image`
 
 In the command line where the Dockerfile is located, run `docker build -t risserlin/bcb420-base-image:winter2024 .`
+
 2. Open the url on the computer `http://localhost:8078/` to open the RStudio Console on the browser, localhost. 
 3. Create an R notebook.
 4. Construct matrices in the R notebook.
