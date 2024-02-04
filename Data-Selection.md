@@ -6,6 +6,7 @@ Date Feb 02, 2024
 2. Curate the search criteria desired.
 `Search (("Homo sapiens"[Organism] AND ("2022"[PDAT] : "2023/09/01"[PDAT]) AND high throughput sequencing) AND "Homo sapiens"[porgn:__txid9606]) AND "Severe acute respiratory syndrome coronavirus 2"[porgn:__txid2697049]`
 3. Go through the 527 results found and pick one that's interesting to me. 
+4. Post the selected GEO dataset on [student wiki](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki) for feedback.
 
 # Final selection
 [Transcriptional profiling of organoid glomeruli isolated from human kidney organoids modelling congenital nephrotic syndrome](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205647)
