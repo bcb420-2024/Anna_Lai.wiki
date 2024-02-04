@@ -1,7 +1,5 @@
 # Account Set Up
 Date January 19, 2024
-Time expected: 2 hours
-Actual time: 2.5 hours
 
 # Steps
 1. Create a docker file that adds three libraries to the base Docker image. The resulting image can be found [here](https://hub.docker.com/u/laianna).
