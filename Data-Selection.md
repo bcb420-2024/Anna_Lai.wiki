@@ -2,7 +2,7 @@
 Date Feb 02, 2024
 
 # Steps
-1. Go to NCBI website and [Advanced Search](https://www.ncbi.nlm.nih.gov/gds/advanced/) option.
+1. Go to NCBI website and open [Advanced Search](https://www.ncbi.nlm.nih.gov/gds/advanced/) option.
 2. Curate the search criteria desired.
 `Search (("Homo sapiens"[Organism] AND ("2022"[PDAT] : "2023/09/01"[PDAT]) AND high throughput sequencing) AND "Homo sapiens"[porgn:__txid9606]) AND "Severe acute respiratory syndrome coronavirus 2"[porgn:__txid2697049]`
 3. Go through the 527 results found and pick one that's interesting to me. 
