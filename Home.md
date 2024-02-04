@@ -8,6 +8,8 @@ annateresa.lai@mail.utoronto.ca
 
 [Docker](https://github.com/bcb420-2024/Anna_Lai/wiki/Journal-Entry-%E2%80%90-Docker)
 
+[Data Selection](https://github.com/bcb420-2024/Anna_Lai/wiki/Data-Selection)
+
 # Assignments
 Homework 1
 
