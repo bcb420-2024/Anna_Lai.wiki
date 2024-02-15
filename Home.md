@@ -10,7 +10,7 @@ annateresa.lai@mail.utoronto.ca
 
 [Data Selection](https://github.com/bcb420-2024/Anna_Lai/wiki/Data-Selection)
 
-[Annotation Data Source] (https://www.cancer.gov/ccg/research/genome-sequencing/tcga)
+[Annotation Data Source](https://github.com/bcb420-2024/Anna_Lai/wiki/Journal-Entry-%E2%80%90-Annotation-Data-Source)
 
 # Assignments
 Homework 1
