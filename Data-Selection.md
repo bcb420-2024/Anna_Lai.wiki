@@ -14,9 +14,9 @@ Date Feb 02, 2024
 # Selected data checklist
 - with good coverage ✅ More than 60000 genes included.
 - not much older than ten years (quality!) ✅ Data published on Sep 07, 2022 to GEO.
-- with sufficient numbers of replicates ✅ There were three sample cell lines, from a control fibroblast cell line and two iPSC lines from patient blood samples (one homozygous R168H and one unaffected relative). 
+- with sufficient numbers of replicates ✅ There are 27 samples in total. 
 - collected under interesting conditions ✅ Conditions relevant to the research.
-- Contains at least 2 classes, or conditions to enable differential expression calculation ✅ Three conditions/ cell line included. 
+- Contains at least 2 classes, or conditions to enable differential expression calculation ✅ Three conditions/ cell line included. One control fibroblast cell line and two iPSC lines from patient blood samples (one homozygous R168H and one unaffected relative). 
 - mapped to unique human gene identifiers ✅ Ensembl gene ID is used. It came with the gene symbol.
 
 
