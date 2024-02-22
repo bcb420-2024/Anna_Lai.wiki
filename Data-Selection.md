@@ -11,5 +11,14 @@ Date Feb 02, 2024
 # Final selection
 [Transcriptional profiling of organoid glomeruli isolated from human kidney organoids modelling congenital nephrotic syndrome](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205647)
 
+# Selected data checklist
+- with good coverage ✅ More than 60000 genes included.
+- not much older than ten years (quality!) ✅ Data published on Sep 07, 2022 to GEO.
+- with sufficient numbers of replicates ✅ There were three sample cell lines, from a control fibroblast cell line and two iPSC lines from patient blood samples (one homozygous R168H and one unaffected relative). 
+- collected under interesting conditions ✅ Conditions relevant to the research.
+- Contains at least 2 classes, or conditions to enable differential expression calculation ✅ Three conditions/ cell line included. 
+- mapped to unique human gene identifiers ✅ Ensembl gene ID is used. It came with the gene symbol.
+
+
 # Citation and References (if any)
 Dorison A, Ghobrial I, Graham A, Peiris T et al. Kidney Organoids Generated Using an Allelic Series of NPHS2 Point Variants Reveal Distinct Intracellular Podocin Mistrafficking. J Am Soc Nephrol 2023 Jan 1;34(1):88-109. PMID: [36167728](https://www.ncbi.nlm.nih.gov/pubmed/36167728)
