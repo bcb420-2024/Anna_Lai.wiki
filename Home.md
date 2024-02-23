@@ -16,8 +16,8 @@ annateresa.lai@mail.utoronto.ca
 
 # Assignments
 
-[Homework 1](https://github.com/bcb420-2024/Anna_Lai/wiki/Assignment-%231-%E2%80%90-Data-set-selection-and-initial-Processing) [RNotebk](https://html-preview.github.io/?url=https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.html)
-
-Homework 2
-
-Homework 3
+| Journal         | Link to Repo                                                                                           |
+|-----------------|--------------------------------------------------------------------------------------------------------|
+| [Homework 1](https://github.com/bcb420-2024/Anna_Lai/wiki/Assignment-%231-%E2%80%90-Data-set-selection-and-initial-Processing)       | [RNotebk](https://html-preview.github.io/?url=https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.html) |
+| Homework 2      | Link |
+| Homework 3      | Link |
