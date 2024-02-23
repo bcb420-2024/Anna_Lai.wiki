@@ -12,6 +12,8 @@ annateresa.lai@mail.utoronto.ca
 
 [Annotation Data Source](https://github.com/bcb420-2024/Anna_Lai/wiki/Journal-Entry-%E2%80%90-Annotation-Data-Source)
 
+[RNotebook Notes](https://github.com/bcb420-2024/Anna_Lai/wiki/RNoteBook-Notes)
+
 # Assignments
 Homework 1
 
