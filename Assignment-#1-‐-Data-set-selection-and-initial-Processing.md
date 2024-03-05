@@ -44,6 +44,7 @@ Please refer to the Journal [Data Selection](https://github.com/bcb420-2024/Anna
 
 ## Link to Assignment 1
 The R file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.Rmd
+
 The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.html
 
 To view rendered HTML: https://html-preview.github.io/?url=https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.html
