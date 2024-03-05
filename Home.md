@@ -14,6 +14,8 @@ annateresa.lai@mail.utoronto.ca
 
 [RNotebook Notes](https://github.com/bcb420-2024/Anna_Lai/wiki/RNoteBook-Notes)
 
+[G:Profiler](https://github.com/bcb420-2024/Anna_Lai/wiki/Journal-Entry-%E2%80%90-G:Profiler)
+
 # Assignments
 
 | Journal         | Link to Repo                                                                                           |
