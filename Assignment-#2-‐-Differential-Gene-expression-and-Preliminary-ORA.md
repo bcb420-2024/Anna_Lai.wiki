@@ -5,6 +5,7 @@ Notes that are not included in the final submission. For a coherent story of the
 
 ## Links to Assignment 1
 The R file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.Rmd
+
 The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.html
 
 ## Differential Gene expression
