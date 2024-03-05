@@ -1,0 +1,21 @@
+## Differential Gene expression and Preliminary ORA 
+Date March 05, 2024
+
+Notes that are not included in the final submission. For a coherent story of the data, please refer to the HTML file generated for this assignment. 
+
+## Links to Assignment 1
+The R file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.Rmd
+The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.html
+
+## Differential Gene expression
+
+## Threshold over-representation analysis
+
+## Intrepretation
+
+## Links to Assignment 2
+The R file: 
+The HTML filed: 
+
+## Citations
+- Dorison A, Ghobrial I, Graham A, Peiris T et al. Kidney Organoids Generated Using an Allelic Series of NPHS2 Point Variants Reveal Distinct Intracellular Podocin Mistrafficking. J Am Soc Nephrol 2023 Jan 1;34(1):88-109. PMID: [36167728](https://www.ncbi.nlm.nih.gov/pubmed/36167728)
