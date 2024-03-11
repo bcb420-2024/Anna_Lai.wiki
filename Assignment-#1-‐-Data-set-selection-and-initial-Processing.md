@@ -39,8 +39,10 @@ Hence Online Query was made and used to select the data.
 Please refer to the Journal [Data Selection](https://github.com/bcb420-2024/Anna_Lai/wiki/Data-Selection).
 
 ## Data cleaning and HUGO mapping 
+The data is already presented with HUGO gene labels. Please refer to the details in the Rnotebook.
 
 ## Data Normalization
+Please refer to the details in the Rnotebook.
 
 ## Link to Assignment 1
 The R file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.Rmd
