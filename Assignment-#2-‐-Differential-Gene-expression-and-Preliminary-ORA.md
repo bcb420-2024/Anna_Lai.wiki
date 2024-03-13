@@ -13,6 +13,14 @@ There are 9 conditions with 3 biological replicates per condition. In total 27 s
 
 ## Differential Gene expression
 
+The second model I  was trying to use, with both the experimental condition and cell line. Yet the number of combinations is too big. There are already 9 different conditions.
+The error code:
+
+`Coefficients not estimable: exp_groups$sample_groupR168H.RG.Un 
+Warning: Partial NA coefficients for 15865 probe(s)Warning: number of items to replace is not a multiple of replacement lengthWarning: Estimation of var.prior failed - set to default value`
+
+Hence, I just used the condition group as grouping for the data for further investigation. 
+
 ## Threshold over-representation analysis
 
 ## Intrepretation
