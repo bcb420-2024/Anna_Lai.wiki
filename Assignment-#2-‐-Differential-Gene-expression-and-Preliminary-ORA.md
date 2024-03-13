@@ -19,11 +19,12 @@ The error code:
 `Coefficients not estimable: exp_groups$sample_groupR168H.RG.Un 
 Warning: Partial NA coefficients for 15865 probe(s)Warning: number of items to replace is not a multiple of replacement lengthWarning: Estimation of var.prior failed - set to default value`
 
-Hence, I just used the condition group as grouping for the data for further investigation. 
+Hence, I just used the condition group as a grouping for the data for further investigation. 
 
 ## Threshold over-representation analysis
 
-## Intrepretation
+## Interpretation
+Please refer to the RNotebook.
 
 ## Links to Assignment 2
 The R file: 
