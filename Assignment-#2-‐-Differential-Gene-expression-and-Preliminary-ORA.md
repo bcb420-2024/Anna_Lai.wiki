@@ -8,6 +8,9 @@ The R file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.Rmd
 
 The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A1_AnnaLai.html
 
+## Data annotation update
+There are 9 conditions with 3 biological replicates per condition. In total 27 samples.
+
 ## Differential Gene expression
 
 ## Threshold over-representation analysis
