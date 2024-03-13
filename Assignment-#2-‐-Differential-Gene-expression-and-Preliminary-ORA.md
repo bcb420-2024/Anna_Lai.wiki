@@ -27,8 +27,10 @@ Hence, I just used the condition group as a grouping for the data for further in
 Please refer to the RNotebook.
 
 ## Links to Assignment 2
-The R file: 
-The HTML filed: 
+
+The R Markdown file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A2_AnnaLai.Rmd
+
+The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A2_AnnaLai.html
 
 ## Citations
 - Dorison A, Ghobrial I, Graham A, Peiris T et al. Kidney Organoids Generated Using an Allelic Series of NPHS2 Point Variants Reveal Distinct Intracellular Podocin Mistrafficking. J Am Soc Nephrol 2023 Jan 1;34(1):88-109. PMID: [36167728](https://www.ncbi.nlm.nih.gov/pubmed/36167728)
