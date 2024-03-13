@@ -39,6 +39,45 @@ Hence Online Query was made and used to select the data.
 Please refer to the Journal [Data Selection](https://github.com/bcb420-2024/Anna_Lai/wiki/Data-Selection).
 
 ## Data cleaning and HUGO mapping 
+
+Error encountered.
+
+`Error in curl::curl_fetch_memory(url, handle = handle) : 
+  Timeout was reached: [useast.ensembl.org:443] Operation timed out after 60000 milliseconds with 0 bytes received`
+
+The broken connection to Ensembl site cannot be resolved see below.
+
+`ids2convert <- counts_data$Gene.ID
+
+mart = useEnsembl("ENSEMBL_MART_ENSEMBL")
+biomart=useMart(biomart="ensembl", dataset="hsapiens_gene_ensembl")
+ensembl <- useEnsembl(biomart, dataset,host="www.ensembl.org", version = NULL, GRCh = NULL, mirror = NULL, verbose = FALSE)
+
+ensembl <- useDataset("hsapiens_gene_ensembl",mart=ensembl)
+# save the file because it is computationally intensive.
+conversion_stash <- "id_conversion.rds"
+
+if(file.exists(conversion_stash)){
+  id_conversion <- readRDS(conversion_stash)
+} else {
+id_conversion <- getBM(attributes =
+  c("ensembl_gene_id","hgnc_symbol"),
+  filters = c("ensembl_gene_id"),
+  values = ids2convert,
+  mart = ensembl
+  )
+saveRDS(id_conversion, conversion_stash)
+}`
+
+error message 
+
+'Ensembl site unresponsive, trying asia mirror
+Ensembl site unresponsive, trying useast mirror
+Error in .chooseEnsemblMirror(mirror = mirror, httr_config = httr_config) : 
+  Unable to query any Ensembl site'
+
+Hence a different R library was used.
+
 The data is already presented with HUGO gene labels. Please refer to the details in the Rnotebook.
 
 ## Data Normalization
