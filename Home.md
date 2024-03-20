@@ -16,6 +16,8 @@ annateresa.lai@mail.utoronto.ca
 
 [G:Profiler](https://github.com/bcb420-2024/Anna_Lai/wiki/Journal-Entry-%E2%80%90-G:Profiler)
 
+[GESA](https://github.com/bcb420-2024/Anna_Lai/wiki/Journal-Entry-%E2%80%90-GESA)
+
 # Assignments
 
 | Journal         | Link to Repo                                                                                           |
