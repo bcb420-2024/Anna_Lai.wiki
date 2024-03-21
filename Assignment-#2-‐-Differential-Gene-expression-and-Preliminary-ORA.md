@@ -22,6 +22,7 @@ Warning: Partial NA coefficients for 15865 probe(s)Warning: number of items to r
 Hence, I just used the condition group as a grouping for the data for further investigation. 
 
 ## Threshold over-representation analysis
+G:profiler used. There is a R package for it but didn't utilize it. Completed the  ORA on the web platform instead.
 
 ## Interpretation
 Please refer to the RNotebook.
