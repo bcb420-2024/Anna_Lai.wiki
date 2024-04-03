@@ -34,5 +34,5 @@ The R Markdown file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A2_AnnaLa
 The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A2_AnnaLai.html
 
 ## Citations
-For the RNoteboo, I used a research aid application [Zotero](https://www.zotero.org/) to generate the bib file, which I highly recommend. 
+For the RNotebook, I used a research aid application [Zotero](https://www.zotero.org/) to generate the bib file, which I highly recommend. 
 - Dorison A, Ghobrial I, Graham A, Peiris T et al. Kidney Organoids Generated Using an Allelic Series of NPHS2 Point Variants Reveal Distinct Intracellular Podocin Mistrafficking. J Am Soc Nephrol 2023 Jan 1;34(1):88-109. PMID: [36167728](https://www.ncbi.nlm.nih.gov/pubmed/36167728)
