@@ -9,10 +9,19 @@ The R Markdown file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A2_AnnaLa
 The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A2_AnnaLai.html
 
 ## Non-Thresholded Gene set Enrichment Analysis
+GESA is a non-thresholded gene set enrichment analysis method. For details please refer to the RMarkdown.
 
 ## Visualization of Gene set Enrichment Analysis in Cytospace
 
 ## Interpretation and detailed view of results
+
+1. Do the enrichment results support the conclusions or mechanisms discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
+2. Can you find evidence, i.e. publications, to support some of the results that you see? How does this evidence support your result?
+
+## Post analysis of the main network
+I chose to study of post analyst of the main network because the cells are known to have PODOCIN protein variation. Hence I would like to dwell into the expression difference and pathway connection difference resulting from PODOCIN protein mutation.
+
+**Additional Question** Add a post-analysis to your main network using specific transcription factors, microRNAs or drugs. Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model). What does this post-analysis show?
 
 ## Links to Assignment 3:
 The R Markdown file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A3_AnnaLai.Rmd
