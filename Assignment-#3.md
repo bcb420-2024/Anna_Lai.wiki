@@ -33,7 +33,6 @@ To solve this problem, I built the network inside Cytoscape instead of GSEA as s
 
 ![enrichment_param](https://github.com/bcb420-2024/Anna_Lai/blob/main/A3figs/enrichment_param.png)
 
-
 ## Interpretation and detailed view of results
 
 1. Do the enrichment results support the conclusions or mechanisms discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
@@ -42,7 +41,10 @@ To solve this problem, I built the network inside Cytoscape instead of GSEA as s
 Please see the RMarkdown for answers to these questions.
 
 ## Post analysis of the main network
-I chose to study of post analyst of the main network because the cells are known to have PODOCIN protein variation. Hence I would like to dwell into the expression difference and pathway connection difference resulting from PODOCIN protein mutation.
+I chose to study Transcription Factor of post analyst of the main network because the cells are known to have PODOCIN protein variation. Hence I would like to dwell into the expression difference and pathway connection difference resulting from PODOCIN protein mutation.
+
+The dataset used: https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/TranscriptionFactors/ 
+[Human_TranscriptionFactors_MSigdb_March_01_2024_symbol.gmt](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_March_01_2024_symbol.gmt)
 
 **Additional Question** Add a post-analysis to your main network using specific transcription factors, microRNAs or drugs. Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model). What does this post-analysis show?
 
