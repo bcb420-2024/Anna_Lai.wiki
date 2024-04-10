@@ -39,6 +39,8 @@ To solve this problem, I built the network inside Cytoscape instead of GSEA as s
 1. Do the enrichment results support the conclusions or mechanisms discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
 2. Can you find evidence, i.e. publications, to support some of the results that you see? How does this evidence support your result?
 
+Please see the RMarkdown for answers to these questions.
+
 ## Post analysis of the main network
 I chose to study of post analyst of the main network because the cells are known to have PODOCIN protein variation. Hence I would like to dwell into the expression difference and pathway connection difference resulting from PODOCIN protein mutation.
 
