@@ -43,8 +43,9 @@ Please see the RMarkdown for answers to these questions.
 ## Post analysis of the main network
 I chose to study Transcription Factor of post analyst of the main network because the cells are known to have PODOCIN protein variation. Hence I would like to dwell into the expression difference and pathway connection difference resulting from PODOCIN protein mutation.
 
-The dataset used: https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/TranscriptionFactors/ 
-[Human_TranscriptionFactors_MSigdb_March_01_2024_symbol.gmt](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_March_01_2024_symbol.gmt)
+The dataset used: https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/DrugTargets/
+
+[Human_DrugBank_approved_symbol.gmt](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt)
 
 **Additional Question** Add a post-analysis to your main network using specific transcription factors, microRNAs or drugs. Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model). What does this post-analysis show?
 
