@@ -12,6 +12,9 @@ The HTML filed: https://github.com/bcb420-2024/Anna_Lai/blob/main/A2_AnnaLai.htm
 GESA is a non-thresholded gene set enrichment analysis method. For details please refer to the RMarkdown.
 
 ## Visualization of Gene set Enrichment Analysis in Cytospace
+Encountered difficulties building the network. Perhaps because the coverage was too high.
+`[1712777096273] [INFO] Unable to create Enrichment Map: Internal Server Error
+Failed: Cannot read the array length because "dir_listing" is nul`
 
 ## Interpretation and detailed view of results
 
