@@ -16,6 +16,24 @@ Encountered difficulties building the network. Perhaps because the coverage was 
 `[1712777096273] [INFO] Unable to create Enrichment Map: Internal Server Error
 Failed: Cannot read the array length because "dir_listing" is nul`
 
+The first attempt to solve the problem was reduce the number of genes included using this code:
+
+```{r reduce the number of genes included to make a graphic }
+gsea_r <- read.delim("./a3_analysis.GseaPreranked.1712263512608/edb/ranked.rnk", row.names = NULL)
+colnames(gsea_r) <- c("Gene", "value")
+gsea_r
+sorted_negative_genes <- top_n(arrange(subset(gsea_r, value < 0), desc(value)), n = 1000)
+merged_data <- rbind(subset(gsea_r, value >= 0)[1:1000,], sorted_negative_genes)
+write.table(merged_data, "./a3_analysis.GseaPreranked.1712263512608/edb/ranked_less.rnk", sep="\t", quote=FALSE, row.names=FALSE)
+```
+
+Yet I got the same error message.
+
+To solve this problem, I built the network inside Cytoscape instead of GSEA as shown below. the network was successfully built.
+
+![enrichment_param](https://github.com/bcb420-2024/Anna_Lai/blob/main/A3figs/enrichment_param.png)
+
+
 ## Interpretation and detailed view of results
 
 1. Do the enrichment results support the conclusions or mechanisms discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
