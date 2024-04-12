@@ -41,13 +41,26 @@ To solve this problem, I built the network inside Cytoscape instead of GSEA as s
 Please see the RMarkdown for answers to these questions.
 
 ## Post analysis of the main network
-I chose to study Transcription Factor of post analyst of the main network because the cells are known to have PODOCIN protein variation. Hence I would like to dwell into the expression difference and pathway connection difference resulting from PODOCIN protein mutation.
+I chose to study the drug target of post analyst of the main network because the cells are known to have PODOCIN protein variation. Hence I would like to dwell on the expression difference and pathway connection difference resulting from PODOCIN protein mutation.
 
 The dataset used: https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/DrugTargets/
 
 [Human_DrugBank_approved_symbol.gmt](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt)
 
 **Additional Question** Add a post-analysis to your main network using specific transcription factors, microRNAs or drugs. Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model). What does this post-analysis show?
+Please refer to the answer in the RMarkDown Notebook.
+
+![Initial drug target map generated. It looked messy, hence I reorganized it.](https://github.com/bcb420-2024/Anna_Lai/blob/main/A3figs/drug_network_messy.png)
+
+It was very interesting to see some nodes with multiple, or even more than 10 approved drug targets.
+
+![Super Node](https://github.com/bcb420-2024/Anna_Lai/blob/main/A3figs/super_node.png)
+
+![Super node 2](https://github.com/bcb420-2024/Anna_Lai/blob/main/A3figs/serotonin.png)
+
+There's drugs that target multiple pathways as well.
+
+![Muti target](https://github.com/bcb420-2024/Anna_Lai/blob/main/A3figs/succ.png)
 
 ## Links to Assignment 3:
 The R Markdown file: https://github.com/bcb420-2024/Anna_Lai/blob/main/A3_AnnaLai.Rmd
